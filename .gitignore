@@ -1,0 +1,23 @@
+# Cache e bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Arquivos locais de apresentacao, rascunhos e notas pessoais (fora do escopo do repo)
+_arquivo_local/
+*.pptx
+~$*
+
+# Sistema operacional e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

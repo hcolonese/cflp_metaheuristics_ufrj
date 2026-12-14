@@ -1,0 +1,9 @@
+{
+  "I_300": {
+    "qtd_solucoes": 20,
+    "melhor_custo": 116335,
+    "pior_custo_pool": 117582,
+    "configuracoes_y_distintas": 5,
+    "hamming_medio_y": 40.0
+  }
+}

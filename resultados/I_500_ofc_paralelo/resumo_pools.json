@@ -1,0 +1,9 @@
+{
+  "I_500": {
+    "qtd_solucoes": 20,
+    "melhor_custo": 203079,
+    "pior_custo_pool": 204583,
+    "configuracoes_y_distintas": 5,
+    "hamming_medio_y": 59.54
+  }
+}

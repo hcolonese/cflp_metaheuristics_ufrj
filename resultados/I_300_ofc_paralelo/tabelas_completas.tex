@@ -1,0 +1,62 @@
+% Tabelas LaTeX geradas automaticamente por rodar_tudo.py
+
+\begin{table}[htbp]
+\centering
+\caption{Tabela comparativa oficial (10 rodadas por abordagem meta-heurística).}
+\begin{tabular}{llrrrrrrrr}
+\hline
+Inst & MH & BIni & Best & Gap (\%) & Max & AvgV & StdV & AvgT (s) & BKS Lit \\
+\hline
+I\_300 & VNS+VND & 521922.00 & 116335.00 & 348.64\% & 118915.00 & 117745.60 & 689.26 & 301.19 & 113499 \\
+I\_300 & PSO & 146097.00 & 136600.00 & 6.95\% & 138315.00 & 137375.30 & 546.79 & 300.00 & 113499 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Comparação entre variantes de parâmetros (divisão 5 + 5 rodadas).}
+\begin{tabular}{llrrrrrrrr}
+\hline
+Inst & Variante & N & BIni & Best & Gap (\%) & Max & AvgV & StdV & AvgT (s) \\
+\hline
+I\_300 & VNS\_k4 & 5 & 521922.00 & 117493.00 & 344.22\% & 118915.00 & 118044.20 & 612.68 & 301.03 \\
+I\_300 & VNS\_k8 & 5 & 521922.00 & 116335.00 & 348.64\% & 118131.00 & 117447.00 & 686.04 & 301.35 \\
+I\_300 & PSO\_P20 & 5 & 146097.00 & 136600.00 & 6.95\% & 137864.00 & 137222.80 & 516.48 & 300.00 \\
+I\_300 & PSO\_P35 & 5 & 146817.00 & 136828.00 & 7.30\% & 138315.00 & 137527.80 & 589.76 & 300.00 \\
+\hline
+\end{tabular}
+\end{table}
+
+% Tabela expandida com as 10 execucoes individuais por MH
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Resultados individuais das execuções e tempos por etapa.}
+\begin{tabular}{lllrrrrrrr}
+\hline
+Inst & Variante & R & Seed & Inicial & Best & Fixo & Transp & Abertas & Tempo (s) \\
+\hline
+I\_300 & VNS\_k4 & 1 & 101 & 521922 & 117806 & 74980 & 42826 & 139 & 300.94 \\
+I\_300 & VNS\_k4 & 2 & 202 & 521922 & 117493 & 76300 & 41193 & 136 & 301.71 \\
+I\_300 & VNS\_k4 & 3 & 303 & 521922 & 117568 & 76710 & 40858 & 139 & 300.95 \\
+I\_300 & VNS\_k4 & 4 & 404 & 521922 & 118439 & 76930 & 41509 & 137 & 300.99 \\
+I\_300 & VNS\_k4 & 5 & 505 & 521922 & 118915 & 76710 & 42205 & 134 & 300.53 \\
+I\_300 & VNS\_k8 & 6 & 606 & 521922 & 117831 & 75910 & 41921 & 136 & 301.74 \\
+I\_300 & VNS\_k8 & 7 & 707 & 521922 & 117347 & 76980 & 40367 & 139 & 300.37 \\
+I\_300 & VNS\_k8 & 8 & 808 & 521922 & 116335 & 75740 & 40595 & 141 & 300.71 \\
+I\_300 & VNS\_k8 & 9 & 909 & 521922 & 117591 & 76350 & 41241 & 143 & 302.38 \\
+I\_300 & VNS\_k8 & 10 & 1010 & 521922 & 118131 & 77120 & 41011 & 137 & 301.55 \\
+I\_300 & PSO\_P20 & 1 & 101 & 150103 & 136862 & 89360 & 47502 & 150 & 300.00 \\
+I\_300 & PSO\_P20 & 2 & 202 & 148343 & 137593 & 90670 & 46923 & 150 & 300.00 \\
+I\_300 & PSO\_P20 & 3 & 303 & 151988 & 137195 & 89480 & 47715 & 152 & 300.00 \\
+I\_300 & PSO\_P20 & 4 & 404 & 149641 & 136600 & 91350 & 45250 & 147 & 300.00 \\
+I\_300 & PSO\_P20 & 5 & 505 & 146097 & 137864 & 92180 & 45684 & 148 & 300.00 \\
+I\_300 & PSO\_P35 & 6 & 606 & 148776 & 138315 & 92330 & 45985 & 160 & 300.00 \\
+I\_300 & PSO\_P35 & 7 & 707 & 146817 & 137091 & 91820 & 45271 & 153 & 300.00 \\
+I\_300 & PSO\_P35 & 8 & 808 & 148650 & 137825 & 92550 & 45275 & 152 & 300.00 \\
+I\_300 & PSO\_P35 & 9 & 909 & 149914 & 136828 & 87910 & 48918 & 146 & 300.00 \\
+I\_300 & PSO\_P35 & 10 & 1010 & 148525 & 137580 & 93210 & 44370 & 156 & 300.00 \\
+\hline
+\end{tabular}
+\end{table}

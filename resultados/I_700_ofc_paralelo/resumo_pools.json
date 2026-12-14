@@ -1,0 +1,9 @@
+{
+  "I_700": {
+    "qtd_solucoes": 20,
+    "melhor_custo": 262258,
+    "pior_custo_pool": 267497,
+    "configuracoes_y_distintas": 5,
+    "hamming_medio_y": 50.56
+  }
+}

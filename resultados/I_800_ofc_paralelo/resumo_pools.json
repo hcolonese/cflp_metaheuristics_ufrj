@@ -1,0 +1,9 @@
+{
+  "I_800": {
+    "qtd_solucoes": 20,
+    "melhor_custo": 314722,
+    "pior_custo_pool": 315450,
+    "configuracoes_y_distintas": 4,
+    "hamming_medio_y": 45.53
+  }
+}

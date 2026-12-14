@@ -1,0 +1,9 @@
+{
+  "I_400": {
+    "qtd_solucoes": 20,
+    "melhor_custo": 171970,
+    "pior_custo_pool": 173054,
+    "configuracoes_y_distintas": 4,
+    "hamming_medio_y": 53.29
+  }
+}
